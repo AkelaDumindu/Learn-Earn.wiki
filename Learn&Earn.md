@@ -6,7 +6,7 @@ Behind the scenes, the efficiency of MySQL drives our database management, ensur
 
 Each line of code represents our commitment to creating a platform that not only showcases a diverse array of products but also serves as a springboard for personal growth and achievement. We invite you to join us in shaping the future of Learn&Earn. Whether you're passionate about front-end development, back-end architecture, or database management, your contributions are valuable as we evolve this project into an even more impactful educational and e-commerce hub.
 
-Explore, contribute, and be a part of the journey at Learn&Earn on GitHub. Together, let's build a platform that not only meets current needs but also anticipates [Learn&Earn.pdf]("D:\UNI file\web site demo\Learn&Earn.pdf")
+Explore, contribute, and be a part of the journey at Learn&Earn on GitHub. Together, let's build a platform that not only meets current needs but also anticipates 
 
 
 
